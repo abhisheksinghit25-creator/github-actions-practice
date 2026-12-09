@@ -1,0 +1,17 @@
+name: Frist Github Action
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: ubuntu-latest
+        uses: actions/checkout@v4
+
+      - name: print a message
+        run: echo "Hello! Github Actions is Working."
+
+
