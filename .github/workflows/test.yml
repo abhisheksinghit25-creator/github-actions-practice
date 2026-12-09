@@ -1,0 +1,12 @@
+name: Second GitHub Action
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  second-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print a message
+        run: echo "This is my second GitHub Action."
